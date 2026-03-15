@@ -1,0 +1,75 @@
+/* PAGE */
+body {
+    margin: 0;
+    background: #f6fff8;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* LAYOUT */
+.App {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* USER FORM CARD */
+.user-section {
+    width: 350px;
+    background: #fff9db;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.form-title {
+    margin-bottom: 15px;
+    color: #3a7d44;
+}
+
+/* INPUT */
+.user-section input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #b7e4c7;
+    outline: none;
+    background: #f8fff9;
+    box-sizing: border-box;
+}
+
+.user-section input:focus {
+    border-color: #52b788;
+    box-shadow: 0 0 5px rgba(82,183,136,0.3);
+}
+
+/* BUTTON */
+.user-section button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #a8e6a3;
+    color: #1b5e20;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.user-section button:hover {
+    background: #8edb8a;
+}
+
+/* USER INFO CARD */
+.user_page {
+    margin-top: 20px;
+    background: #fff3b0;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #ffd60a;
+}
+
+.user_page h3 {
+    margin-top: 0;
+    color: #1b5e20;
+}
