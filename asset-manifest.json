@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/user-form/static/css/main.34030be3.css",
+    "main.js": "/user-form/static/js/main.592aa20d.js",
+    "static/js/453.5c1020e7.chunk.js": "/user-form/static/js/453.5c1020e7.chunk.js",
+    "index.html": "/user-form/index.html",
+    "main.34030be3.css.map": "/user-form/static/css/main.34030be3.css.map",
+    "main.592aa20d.js.map": "/user-form/static/js/main.592aa20d.js.map",
+    "453.5c1020e7.chunk.js.map": "/user-form/static/js/453.5c1020e7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.34030be3.css",
+    "static/js/main.592aa20d.js"
+  ]
+}
